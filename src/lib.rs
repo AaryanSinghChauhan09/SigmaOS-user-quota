@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-user-quota: user quota component model.
 //!
 //! Real implementation: quotas, events, validation, deterministic storage.
