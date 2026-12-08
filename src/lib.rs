@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-user-quota: userspace per-user disk-usage accounting with
 //! configurable soft/hard limits (warnquota-style reporting).

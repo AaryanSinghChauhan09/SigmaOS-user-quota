@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-user-quota — userspace per-user usage/limit CLI.
 //!
 //! Commands:
