@@ -295,7 +295,7 @@ mod tests {
 
     #[test]
     fn quota_conf_parse() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let dir = std::env::temp_dir().join(format!("sigmaos-quota-cfg-{}", std::process::id()));
         fs::create_dir_all(&dir).unwrap();
         fs::write(dir.join("quota.conf"), "# c\n/home\tHome dirs\n/var\tVar\n").unwrap();
@@ -356,7 +356,7 @@ mod tests {
 
     #[test]
     fn set_and_load_limit_roundtrip() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let dir = std::env::temp_dir().join(format!(
             "sigmaos-quota-lim-{}-{}",
             std::process::id(),
