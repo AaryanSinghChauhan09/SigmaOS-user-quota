@@ -1,6 +1,6 @@
 ---
 name: sigmaos-user-quota-maintenance
-description: Maintain SigmaOS-user-quota (system): user quota
+description: "Maintain SigmaOS-user-quota (system): user quota"
 ---
 
 # SigmaOS-user-quota Maintenance & Parity Skill
