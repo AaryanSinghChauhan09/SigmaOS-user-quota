@@ -1,6 +1,6 @@
 # SigmaOS-user-quota
 
-- **Description:** user quota
+- **Description:** SigmaOS-user-quota — User Management component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~538 non-empty LOC
 - **Tests:** `tests/` present
