@@ -3,7 +3,7 @@ name = "SigmaOS-user-quota"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-user-quota — User Management component for SigmaOS."
+description = "userspace per-user disk-usage accounting with"
 upstream = []
 
 [contract]
