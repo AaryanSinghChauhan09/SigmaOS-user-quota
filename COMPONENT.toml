@@ -7,7 +7,7 @@ description = "userspace per-user disk-usage accounting with"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-user-quota"]
 depends_on = []
 
 [maturity]
