@@ -3,7 +3,7 @@ name = "SigmaOS-user-quota"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS user-quota component - user_management"
+description = "Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting)"
 
 [lib]
 name = "user_quota"

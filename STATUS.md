@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** user quota
+- **Description:** Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-user-quota` · Version `0.1.0` · Kind `user_management` · Category `User Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

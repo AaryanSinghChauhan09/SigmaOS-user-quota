@@ -3,7 +3,7 @@ name = "SigmaOS-user-quota"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "userspace per-user disk-usage accounting with"
+description = "Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting)"
 upstream = []
 
 [contract]

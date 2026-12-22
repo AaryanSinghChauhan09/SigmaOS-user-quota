@@ -1,6 +1,6 @@
 # SigmaOS-user-quota
 
-- **Description:** SigmaOS-user-quota — User Management component for SigmaOS.
+- **Description:** Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~538 non-empty LOC
 - **Tests:** `tests/` present
