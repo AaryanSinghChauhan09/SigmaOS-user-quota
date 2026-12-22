@@ -4,7 +4,7 @@ user quota
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-user-quota`
 - **Maturity:** Implemented
 - **Language:** rust
 
