@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Userspace per-user disk-usage accounting with configurable soft/hard limits (warnquota-style reporting)"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
